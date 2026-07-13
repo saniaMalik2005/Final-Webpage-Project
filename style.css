@@ -175,6 +175,10 @@ body{
     border-radius:12px;
     padding:30px;
     text-align:left;
+  
+}
+.common{
+    padding-top: 15px;
 }
 
 .card h5{
