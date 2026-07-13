@@ -8,5 +8,5 @@ git push -u origin main
 
 
 git add .
-git commit -m "ai part"
+git commit -m "footer part"
 git push -u origin main
