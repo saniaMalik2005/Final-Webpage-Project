@@ -275,3 +275,74 @@ body{
 }
 
 /* geneeted by ai */
+/* AI Generated Section */
+
+.journey{
+    padding:90px 0;
+}
+
+.journey-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.journey-title h1{
+    font-size:50px;
+    color:#14213d;
+    margin-bottom:20px;
+}
+
+.journey-title p{
+    color:#575757;
+    max-width:700px;
+    margin:0 auto;
+    line-height:1.8;
+}
+
+.journey-box{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.journey-card{
+    width:360px;
+    border:1px solid #d9d9d9;
+    border-radius:12px;
+    padding:35px;
+    text-align:center;
+    transition:.3s;
+    background:white;
+}
+
+.journey-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+.circle{
+    width:70px;
+    height:70px;
+    margin:auto;
+    margin-bottom:20px;
+    background:#1D4ED8;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.journey-card h3{
+    color:#14213d;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.journey-card p{
+    color:#575757;
+    line-height:1.7;
+}
