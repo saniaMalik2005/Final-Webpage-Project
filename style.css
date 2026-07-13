@@ -275,74 +275,94 @@ body{
 }
 
 /* geneeted by ai */
-/* AI Generated Section */
 
-.journey{
+/*============================
+ Developer Growth Hub
+=============================*/
+
+.growth-hub{
     padding:90px 0;
+    background:#F8FAFC;
 }
 
-.journey-title{
+.hub-heading{
     text-align:center;
     margin-bottom:60px;
 }
 
-.journey-title h1{
-    font-size:50px;
-    color:#14213d;
-    margin-bottom:20px;
+.hub-heading h2{
+    font-size:42px;
+    color:#111827;
+    margin-bottom:15px;
 }
 
-.journey-title p{
-    color:#575757;
-    max-width:700px;
-    margin:0 auto;
-    line-height:1.8;
+.hub-heading p{
+    width:70%;
+    margin:auto;
+    color:#6B7280;
+    line-height:28px;
+    font-size:17px;
 }
 
-.journey-box{
-    display:flex;
-    justify-content:center;
-    gap:30px;
-    flex-wrap:wrap;
+.hub-cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
 }
 
-.journey-card{
-    width:360px;
-    border:1px solid #d9d9d9;
-    border-radius:12px;
-    padding:35px;
+.hub-card{
+    background:#fff;
+    padding:35px 25px;
+    border-radius:18px;
     text-align:center;
     transition:.3s;
-    background:white;
+    border:1px solid #E5E7EB;
 }
 
-.journey-card:hover{
+.hub-card:hover{
     transform:translateY(-8px);
-    box-shadow:0 12px 25px rgba(0,0,0,.08);
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
 }
 
-.circle{
-    width:70px;
-    height:70px;
-    margin:auto;
+.icon{
+    font-size:45px;
     margin-bottom:20px;
-    background:#1D4ED8;
-    color:white;
-    border-radius:50%;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    font-size:24px;
-    font-weight:bold;
 }
 
-.journey-card h3{
-    color:#14213d;
+.hub-card h3{
+    font-size:24px;
     margin-bottom:15px;
-    font-size:24px;
+    color:#111827;
 }
 
-.journey-card p{
-    color:#575757;
-    line-height:1.7;
+.hub-card p{
+    color:#6B7280;
+    line-height:26px;
+    font-size:16px;
+}
+
+/* Responsive */
+
+@media (max-width:992px){
+
+    .hub-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hub-heading p{
+        width:90%;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .hub-cards{
+        grid-template-columns:1fr;
+    }
+
+    .hub-heading h2{
+        font-size:32px;
+    }
+
 }
