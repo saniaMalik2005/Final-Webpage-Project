@@ -93,3 +93,44 @@ body{
 .h12{
    padding-bottom: 20px;
 }
+/* third part */
+.grid{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:30px; 
+}
+.cmnbrd ,img{
+    border: 2px solid rgb(200, 204, 204);
+    border-radius: 8px;
+}
+.cmn{
+    padding-left:20px;
+    /* border:1px solid rgb(200, 204, 204);
+    border-radius: 8px; */
+    padding-top: 20px; 
+    padding-bottom:20px ;
+}
+.main3{
+    margin-top: 50px;
+}
+.medium{
+    color:#2563EB;
+    padding-bottom: 10px;
+}
+.high{
+    color:#0D1B2A;
+    line-height: 2;
+    font-size:20px;
+    font-weight: bold;
+}
+.low{
+    color:#575757;
+}
+.big{
+    text-align: center;
+    font-size: 56px;
+    font-weight: bold;
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+/* fourth section */

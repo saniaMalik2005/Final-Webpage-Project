@@ -8,5 +8,5 @@ git push -u origin main
 
 
 git add .
-git commit -m "banner part"
+git commit -m "Third part"
 git push -u origin main
