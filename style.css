@@ -20,6 +20,9 @@ body{
     margin-top: 30px;
     margin-bottom: 30px;
 }
+.d1 img{
+    border:none;
+}
 .d1{
     padding: 0px 0px;
 }
@@ -330,9 +333,7 @@ body{
 
 /* geneeted by ai */
 
-/*============================
- Developer Growth Hub
-=============================*/
+
 
 .growth-hub{
     padding:90px 0;

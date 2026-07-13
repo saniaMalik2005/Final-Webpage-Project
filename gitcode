@@ -8,5 +8,5 @@ git push -u origin main
 
 
 git add .
-git commit -m "footer part updated"
+git commit -m  " updated part "
 git push -u origin main
