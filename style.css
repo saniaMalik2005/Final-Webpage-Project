@@ -240,3 +240,103 @@ body{
 .active-btn:hover{
     background:#1d4ed8;
 }
+
+/* geneeted by ai */
+
+.tracker{
+    padding:100px 20px;
+    background:#F8FAFC;
+    text-align:center;
+}
+
+.tracker-title{
+    font-size:46px;
+    color:#14213d;
+    margin-bottom:15px;
+}
+
+.tracker-subtitle{
+    color:#666;
+    margin-bottom:50px;
+}
+
+.tracker-box{
+
+    width:700px;
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.mission{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:18px;
+
+    border-bottom:1px solid #E5E7EB;
+
+    font-size:18px;
+
+}
+
+.progress-text{
+
+    margin-top:35px;
+
+    margin-bottom:15px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:15px;
+
+    background:#E5E7EB;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:60%;
+
+    height:100%;
+
+    background:#1D4ED8;
+
+}
+
+.progress-percent{
+
+    margin:20px 0;
+
+    font-weight:bold;
+
+    color:#1D4ED8;
+
+}
+
+.tracker .cmnbtn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    text-decoration:none;
+
+}
